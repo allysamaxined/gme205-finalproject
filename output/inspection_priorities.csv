@@ -1,0 +1,40 @@
+location_id,side_or_approach,group,finding
+A02,Right,Observed issue,Sidewalk absent
+B02,Left,Observed issue,Sidewalk absent
+B03,Left,Observed issue,Sidewalk absent
+PC07,A,Observed issue,Curb ramp absent
+PC08,A,Observed issue,Curb ramp absent
+PC01,B,Needs verification,Curb ramp unobserved
+PC02,A,Needs verification,Curb ramp unobserved
+PC02,B,Needs verification,Curb ramp unobserved
+PC03,A,Needs verification,Curb ramp unobserved
+PC03,B,Needs verification,Curb ramp unobserved
+PC04,A,Needs verification,Curb ramp unobserved
+PC04,B,Needs verification,Curb ramp unobserved
+PC05,A,Needs verification,Curb ramp unobserved
+PC05,B,Needs verification,Curb ramp unobserved
+PC06,A,Needs verification,Curb ramp unknown
+PC06,B,Needs verification,Curb ramp unobserved
+PC07,B,Needs verification,Curb ramp unobserved
+PC08,B,Needs verification,Curb ramp unobserved
+PC09,A,Needs verification,Curb ramp unobserved
+PC09,B,Needs verification,Curb ramp unobserved
+PC10,A,Needs verification,Curb ramp unobserved
+PC10,B,Needs verification,Curb ramp unobserved
+PC11,A,Needs verification,Curb ramp unobserved
+PC11,B,Needs verification,Curb ramp unobserved
+PC12,A,Needs verification,Curb ramp unobserved
+PC12,B,Needs verification,Curb ramp unobserved
+PC13,A,Needs verification,Curb ramp unobserved
+PC13,B,Needs verification,Curb ramp unknown
+PC14,A,Needs verification,Curb ramp unobserved
+PC15,A,Needs verification,Curb ramp unobserved
+PC15,B,Needs verification,Curb ramp unobserved
+PC16,A,Needs verification,Curb ramp unobserved
+PC16,B,Needs verification,Curb ramp unobserved
+PC17,A,Needs verification,Curb ramp unobserved
+PC17,B,Needs verification,Curb ramp unobserved
+PC18,A,Needs verification,Curb ramp unobserved
+PC18,B,Needs verification,Curb ramp unobserved
+PC19,A,Needs verification,Curb ramp unobserved
+PC19,B,Needs verification,Curb ramp unobserved
