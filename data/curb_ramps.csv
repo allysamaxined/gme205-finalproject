@@ -1,0 +1,7 @@
+﻿ramp_id,crossing_id,approach,ramp_landmark,ramp_status,latitude,longitude,source,observation_date,notes
+R01,PC01,A,Beside the Green GSM/VinFast Electric Charging Station.,Present,14.531514,121.072679,Google Street View and Field Observation,2026-12-05,
+R02,PC07,A,Near the unmarked pedestrian crossing at the U-Turn slot.,Absent,14.530341,121.075478,Google Street View and Field Observation,2026-12-05,
+R03,PC08,A,Near the unmarked pedestrian crossing and the gasoline stations Nitro and Flying V.,Absent,14.530388,121.075890,Google Street View and Field Observation,2026-12-05,
+R04,PC13,B,Near the unmarked pedestrian crossing beside the car dealership.,Unknown,14.532455,121.072253,Google Street View and Field Observation,2026-12-05,An unofficial or civillian-created ramp to support entrance to a narrow alley.
+R05,PC14,B,Near the unmarked pedestrian crossing in front of Samaca Road.,Present,14.534205,121.073734,Google Street View and Field Observation,2026-12-05,
+R06,PC06,A,"Near the pedestrian crossing, in front of Palawan Express.",Unknown,14.538066,121.079869,Google Street View and Field Observation,2026-12-05,Make-shift ramp made of metal.

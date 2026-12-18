@@ -1,0 +1,27 @@
+﻿segment_id,side,sidewalk_status,gap_observed,surface_material,surface_condition,obstruction_type,tree_present,source,observation_date,notes
+A01,Left,Partial,Yes,Concrete,Good,Overgrown Shurbs,Yes,Google Street View and Field Observation,2026-12-05,Overgrown shrubs causing difficulty in using the sidewalk.
+A01,Right,Partial,Yes,Concrete,Good,None,No,Google Street View and Field Observation,2026-12-05,
+A02,Left,Partial,Yes,Concrete,Good,Free-standing Sign,Yes,Google Street View and Field Observation,2026-12-05,"Trees and shrub are present, but does not cause difficulties in accessing the sidewalk."
+A02,Right,Absent,Not Applicable,Not Applicable,Not Applicable,Not Applicable,Not Applicable,Google Street View and Field Observation,2026-12-05,"Not applicable, the other sidewalk is located in front of the mall"
+A03,Left,Partial,Yes,Concrete,Fair,"Parked Vehicle, Temporary Construction Barricade",No,Google Street View and Field Observation,2026-12-05,
+A03,Right,Partial,Yes,Concrete,Poor,"Parked Vehicle, Uncollected Waste/Garbage Bags, Construction Materials",No,Google Street View and Field Observation,2026-12-05,Sidewalk is little to non-existent.
+A04,Left,Partial,Yes,Concrete,Poor,"Parked Vehicle, Utility Post",No,Google Street View and Field Observation,2026-12-05,
+A04,Right,Partial,Yes,Concrete,Poor,"Parked Vehicle, Utility Post",No,Google Street View and Field Observation,2026-12-05,
+A05,Left,Partial,Yes,Concrete,Poor,"Parked Vehicle, Utility Post, Open Hole, Temporary Construction Barricade",No,Google Street View and Field Observation,2026-12-05,
+A05,Right,Partial,Yes,Concrete,Poor,"Parked Vehicle, Utility Post, Open Hole, Free-standing Sign",No,Google Street View and Field Observation,2026-12-05,
+A06,Left,Partial,Yes,Concrete,Poor,"Parked Vehicle, Temporary Construction Barricade, Open Hole, Temporary Steel Road Plate, Utility Post",No,Google Street View and Field Observation,2026-12-05,
+A06,Right,Partial,Yes,Concrete,Poor,"Parked Vehicle, Temporary Construction Barricade, Open Hole, Temporary Steel Road Plate",No,Google Street View and Field Observation,2026-12-05,
+A07,Left,Partial,Yes,Concrete,Fair,"Parked Vehicle, Utility Post",No,Google Street View and Field Observation,2026-12-05,
+A07,Right,Partial,Yes,Concrete,Fair,"Parked Vehicle, Utility Post",No,Google Street View and Field Observation,2026-12-05,
+B01,Left,Partial,Yes,Concrete,Good,"Street Vendors, Parked Vehicle",Yes,Google Street View and Field Observation,2026-12-05,"It changes after the turn, only the right side becomes available."
+B01,Right,Partial,Yes,Concrete,Good,"Free-standing Barrier Posts, Overgrown Shrubs",Yes,Google Street View and Field Observation,2026-12-05,Overgrown shrubs causing slight difficulty in using the sidewalk.
+B02,Left,Absent,Not Applicable,Not Applicable,Not Applicable,Not Applicable,Not Applicable,Google Street View and Field Observation,2026-12-05,"Not applicable, the other sidewalk is located at the other side of the road)."
+B02,Right,Partial,Yes,Concrete,Fair,"Parked Vehicle, Street Vendors",No,Google Street View and Field Observation,2026-12-05,
+B03,Left,Absent,Not Applicable,Not Applicable,Not Applicable,Not Applicable,Not Applicable,Google Street View and Field Observation,2026-12-05,"Not applicable, the other sidewalk is located at the other side of the road)."
+B03,Right,Partial,Yes,Concrete,Fair,Parked Vehicle,Yes,Google Street View and Field Observation,2026-12-05,"Trees are present, no difficulty imposed on accessing the sidewalk."
+B04,Left,Partial,Yes,Concrete,Good,None,No,Google Street View and Field Observation,2026-12-05,Sidewalk becomes present after the turn.
+B04,Right,Present,No,Concrete,Good,"Street Vendors, Parked Vehicle",No,Google Street View and Field Observation,2026-12-05,
+B05,Left,Present,No,Concrete,Good,"Street Vendors, Parked Vehicle",No,Google Street View and Field Observation,2026-12-05,
+B05,Right,Partial,Yes,Concrete,Good,"Street Vendors, Parked Vehicle",No,Google Street View and Field Observation,2026-12-05,
+B06,Left,Partial,Yes,Concrete,Poor,"Street Vendors, Parked Vehicle, Garbage Bins, Utility Post",No,Google Street View and Field Observation,2026-12-05,
+B06,Right,Partial,Yes,Concrete,Poor,"Street Vendors, Parked Vehicle, Utility Post",No,Google Street View and Field Observation,2026-12-05,

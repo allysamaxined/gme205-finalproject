@@ -1,0 +1,20 @@
+﻿crossing_id,segment_id,location_description,marking_visibility,latitude,longitude,source,observation_date,notes
+PC01,A01,Beside a curb ramp and speed hump.,Partially Visible,14.531456,121.072659,Google Street View and Field Observation,2026-12-05,
+PC02,A02,In front of the Vista de Lago exit and mall parking.,Partially Visible,14.531230,121.073112,Google Street View and Field Observation,2026-12-05,
+PC03,A02,"Past the parking entrance, in front of All Green convenience store.",Visible,14.530875,121.073780,Google Street View and Field Observation,2026-12-05,
+PC04,A02,"Before the parking entrance, in front of BDO Vista Mall Taguig Branch.",Partially Visible,14.530350,121.075176,Google Street View and Field Observation,2026-12-05,
+PC05,A06,In front of the Holy Cross Chapel and Tricycle Terminal.,Partially Visible,14.537451,121.079586,Google Street View and Field Observation,2026-12-05,
+PC06,A07,In front of the entrance to Tipas Elementary School (Main).,Visible,14.538087,121.079917,Google Street View and Field Observation,2026-12-05,
+PC07,A02,In front of the U-Turn slot beside the mall parking.,No Markings,14.530342,121.075937,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
+PC08,A03,Just beside the Nitro Gas station and in front of Flying V gas station.,No Markings,14.530014,121.076795,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
+PC09,A04,In front of Antero Virata Road entrance.,No Markings,14.531445,121.077278,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
+PC10,A04,In front of Lontoc Road.,No Markings,14.531808,121.077399,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
+PC11,A05,In front of Ruhale Street entrance.,No Markings,14.533997,121.079659,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
+PC12,B01,In front of Lawson convenience store.,No Markings,14.532008,121.071536,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
+PC13,B01,At the turn going to Pedro Cayetano Boulevard.,Partially Visible,14.532198,121.071579,Google Street View and Field Observation,2026-12-05,
+PC14,B02,In front of Samaca Road.,No Markings,14.534201,121.073589,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
+PC15,B04,"After the turn from Pedro Cayetano Boulevard, entrance to Bantayan Road.",No Markings,14.538207,121.075654,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
+PC16,B05,Entrance and exit to and from Bantayan Exit.,No Markings,14.537845,121.077015,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
+PC17,B05,Entrance and exit to and from Purok 1.,No Markings,14.537734,121.077687,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
+PC18,B05,Entrance and exit to and from AR-EP.,No Markings,14.537681,121.077997,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
+PC19,B06,Entrance and exit to and from Purok Dos.,No Markings,14.537567,121.078540,Google Street View and Field Observation,2026-12-05,"This is not a marked pedestrian crossing, but pedestrians cross here."
